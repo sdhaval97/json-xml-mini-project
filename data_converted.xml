@@ -1,0 +1,83 @@
+<?xml version="1.0" ?>
+<EmpJob>
+   <EmpJob>
+      <Global_ID>1006192</Global_ID>
+      <Users_Sys_Id>1006192</Users_Sys_Id>
+      <Email>dummy@successfactors.com</Email>
+      <isContingentWorker>false</isContingentWorker>
+      <username>BrownA84</username>
+      <country/>
+      <legal_entity_id>NLD_0011</legal_entity_id>
+      <legal_entity_name>FrieslandCampina Nederland BV</legal_entity_name>
+      <currency>EUR</currency>
+      <costcenter_code>0136850702_OBB</costcenter_code>
+      <profitcenter_code>0000100396</profitcenter_code>
+      <location_id>NLD_0016</location_id>
+      <location_name>Gerkesklooster</location_name>
+      <contract_location>NLD_0016</contract_location>
+      <organization_unit_code>3127</organization_unit_code>
+      <organization_unit_name>GSC Make Retail &amp; Americas</organization_unit_name>
+      <department_code>GLB_6941</department_code>
+      <department_name>Make Retail &amp; Americas Gerkesklooster - Packaging</department_name>
+      <business_unit_code>3005</business_unit_code>
+      <business_unit_name>Global Supply Chain</business_unit_name>
+      <opco_code>3127</opco_code>
+      <opco_name>GSC Make Retail &amp; Americas</opco_name>
+      <jobcode>GLB_5603</jobcode>
+      <global_job_title>Supply Planner CAO 8</global_job_title>
+      <Job_Title>Supply Planner CAO 8</Job_Title>
+      <JF_Family>Supply Chain Plan &amp; Deliver</JF_Family>
+      <email_account_type>Full Account</email_account_type>
+      <employee_type>1016</employee_type>
+      <employee_status>1006</employee_status>
+      <parent_position>P_30001981</parent_position>
+      <last_updated_time_in_horizon>2025-06-27T08:30:12</last_updated_time_in_horizon>
+      <job_role/>
+      <job_role_description/>
+      <functional_discipline/>
+      <functional_discipline_name/>
+      <job_area_code/>
+      <job_area_name/>
+      <jobcode_code/>
+   </EmpJob>
+   <EmpJob>
+      <Global_ID>1006193</Global_ID>
+      <Users_Sys_Id>1006193</Users_Sys_Id>
+      <Email>dummy@successfactors.com</Email>
+      <isContingentWorker>false</isContingentWorker>
+      <username>HoltS85</username>
+      <country/>
+      <legal_entity_id>NLD_0011</legal_entity_id>
+      <legal_entity_name>FrieslandCampina Nederland BV</legal_entity_name>
+      <currency>EUR</currency>
+      <costcenter_code>0136910390_OBB</costcenter_code>
+      <profitcenter_code>0000100407</profitcenter_code>
+      <location_id>NLD_0036</location_id>
+      <location_name>Wolvega</location_name>
+      <contract_location>NLD_0036</contract_location>
+      <organization_unit_code>3127</organization_unit_code>
+      <organization_unit_name>GSC Make Retail &amp; Americas</organization_unit_name>
+      <department_code>GLB_7014</department_code>
+      <department_name>Make Retail &amp; Americas Wolvega - Packaging Team 3</department_name>
+      <business_unit_code>3005</business_unit_code>
+      <business_unit_name>Global Supply Chain</business_unit_name>
+      <opco_code>3127</opco_code>
+      <opco_name>GSC Make Retail &amp; Americas</opco_name>
+      <jobcode>GLB_5828</jobcode>
+      <global_job_title>Operator CAO D</global_job_title>
+      <Job_Title>Operator CAO D</Job_Title>
+      <JF_Family>Supply Chain Manufacturing</JF_Family>
+      <email_account_type>Full Account</email_account_type>
+      <employee_type>1016</employee_type>
+      <employee_status>1006</employee_status>
+      <parent_position>P_30019608</parent_position>
+      <last_updated_time_in_horizon>2025-07-02T18:16:18</last_updated_time_in_horizon>
+      <job_role/>
+      <job_role_description/>
+      <functional_discipline/>
+      <functional_discipline_name/>
+      <job_area_code/>
+      <job_area_name/>
+      <jobcode_code/>
+   </EmpJob>
+</EmpJob>
